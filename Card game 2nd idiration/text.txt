@@ -1,0 +1,13 @@
+﻿12-01-26
+
+i managed to get a functioning button that can be used and reused 
+i also managed to make it possibe to swetch between different states by pressing said buttons
+
+what i next need to do is make a way to seperate it into different classes. Like have a class for the buttons and gamestates.
+Well actually there wont be many buttons other than the main menu ones so maybe just keep it in the GameElements because its not very nessisery
+
+I also found a sick youtuber that explains all of the things i need in a very clear way
+-Tom Kleen
+Hes small but i like his style of teaching
+
+Well its 02:00 at nigth so i should probably get some sleep
